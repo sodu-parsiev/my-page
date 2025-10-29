@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sodu Parsiev — CTO at Replayed</title>
+    <meta name="description" content="Personal page for Sodu Parsiev, CTO at Replayed — building AI‑assisted tools that match YouTube creators with vetted editors.">
+    <style>
+        :root{
+            --bg:#0b0d10;--card:#11151a;--muted:#9aa4af;--text:#e6edf3;--accent:#8fd1ff;
+        }
+        *{box-sizing:border-box}
+        html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+        a{color:var(--accent);text-decoration:none}
+        a:hover{text-decoration:underline}
+        .wrap{max-width:980px;margin:0 auto;padding:28px}
+        header{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;margin-bottom:24px}
+        .avatar{width:96px;height:96px;border-radius:50%;background:#1e2630;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#b8c2cc;border:1px solid #2b3440}
+        h1{font-size:28px;line-height:1.2;margin:0}
+        .title{font-size:16px;color:var(--muted);margin-top:6px}
+        .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+        .chip{border:1px solid #26303b;color:#cbd5df;background:#121820;border-radius:999px;padding:6px 10px;font-size:12px}
+        .grid{display:grid;gap:18px}
+        @media (min-width:860px){.grid{grid-template-columns:2fr 1fr}}
+        section{background:var(--card);border:1px solid #1a222c;border-radius:14px;padding:18px}
+        h2{font-size:18px;margin:0 0 10px}
+        p{margin:0 0 10px}
+        ul{margin:8px 0 0 18px}
+        .row{display:flex;gap:10px;flex-wrap:wrap}
+        .badge{font-size:12px;padding:4px 8px;background:#0f141a;border:1px solid #26303b;border-radius:8px;color:#cbd5df}
+        footer{margin:16px 0 40px;color:var(--muted);font-size:13px}
+        .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+        .kpi{padding:12px;border:1px solid #1a222c;border-radius:10px;background:#0f1417}
+        .kpi b{display:block;font-size:18px}
+        .list>li{margin:6px 0}
+        .sub{color:var(--muted);font-size:14px}
+        .cta{display:inline-block;margin-top:8px;padding:10px 14px;border-radius:10px;background:#14202a;border:1px solid #223040}
+    </style>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Sodu Parsiev",
+            "jobTitle": "CTO",
+            "worksFor": {"@type":"Organization","name":"Replayed"},
+            "sameAs": [
+                "https://www.linkedin.com/in/sodu-parsiev/",
+                "https://replayed.co/"
+            ]
+        }
+    </script>
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <div class="avatar" aria-hidden="true">SP</div>
+        <div>
+            <h1>Sodu Parsiev</h1>
+            <div class="title">CTO at <a href="https://replayed.co/" target="_blank" rel="noopener">Replayed</a> · Building AI‑assisted tools that match YouTube creators with vetted editors</div>
+            <div class="chips">
+                <div class="chip">CTO</div>
+                <div class="chip">Product Engineering</div>
+                <div class="chip">Laravel · PHP</div>
+                <div class="chip">JavaScript · Vue</div>
+                <div class="chip">WordPress/WooCommerce</div>
+                <div class="chip">AI Matching · Ops</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="grid">
+        <section>
+            <h2>About</h2>
+            <p>I'm a hands‑on engineering leader focused on shipping practical systems that connect creators with the right editors at scale. I enjoy taking products from zero‑to‑one, building lean teams, and turning messy, real‑world workflows into reliable software.</p>
+            <div class="kpis" aria-label="highlights">
+                <div class="kpi"><b>CTO</b><span class="sub">Replayed — product & platform</span></div>
+                <div class="kpi"><b>AI + Ops</b><span class="sub">Style scan & instant editor match</span></div>
+                <div class="kpi"><b>Full‑stack</b><span class="sub">Laravel, PHP, JS, WP</span></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p><a class="cta" href="mailto:hello@sodu.dev">hello@sodu.dev</a></p>
+            <p><a href="https://www.linkedin.com/in/sodu-parsiev/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://replayed.co/" target="_blank" rel="noopener">Replayed</a></p>
+        </section>
+
+        <section>
+            <h2>What I work on</h2>
+            <ul class="list">
+                <li><b>AI‑assisted editor matching:</b> scan a creator's channel style and instantly suggest vetted editors.</li>
+                <li><b>Creator ↔︎ Editor workflow:</b> upload, chat, review, and publish in one app with clear SLAs.</li>
+                <li><b>Scalable operations:</b> queueing, cost controls, and analytics to keep deliveries predictable.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Stack & Focus</h2>
+            <div class="row">
+                <span class="badge">Laravel 10/11</span>
+                <span class="badge">PHP 8</span>
+                <span class="badge">MySQL · Redis</span>
+                <span class="badge">Vue / Alpine</span>
+                <span class="badge">WordPress · WooCommerce</span>
+                <span class="badge">REST · Webhooks</span>
+                <span class="badge">CI/CD</span>
+                <span class="badge">Docker</span>
+                <span class="badge">AWS / S3 / CloudFront</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Selected Work</h2>
+            <ul class="list">
+                <li><b>Replayed Platform:</b> AI style‑scan + instant match; editor marketplace; delivery tracking.</li>
+                <li><b>Commerce plumbing:</b> pricing/markup logic, payment flows (Stripe/Klarna), and lightweight CRM.</li>
+                <li><b>Content ops:</b> creator onboarding and editor QA loops integrated with Discord/Telegram.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <ul class="list">
+                <li><b>Chief Technology Officer — Replayed</b><div class="sub">Leading product/engineering, shipping AI‑assisted matching and end‑to‑end delivery tools.</div></li>
+                <li><b>Full‑stack Engineer</b><div class="sub">Built data pipelines, APIs, and front‑ends across commerce and creator tooling.</div></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Quick Links</h2>
+            <ul class="list">
+                <li><a href="https://replayed.co/" target="_blank" rel="noopener">replayed.co</a></li>
+                <li><a href="https://replayed.co/our-team" target="_blank" rel="noopener">Replayed · Our Team</a></li>
+                <li><a href="https://www.linkedin.com/in/sodu-parsiev/" target="_blank" rel="noopener">LinkedIn profile</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        © <span id="y"></span> Sodu Parsiev · Built with plain HTML & CSS
+    </footer>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
